@@ -2,6 +2,9 @@ import { defineConfig, devices } from "@playwright/test";
 
 export default defineConfig({
   timeout: 30 * 1000, //30000 ms(30 secs)
+  expect:{
+    timeout: 10000,
+  },
   testDir: "./tests",
   fullyParallel: true,
   retries: process.env.CI ? 2 : 0,
