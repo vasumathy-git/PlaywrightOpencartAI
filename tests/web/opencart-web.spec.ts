@@ -124,7 +124,7 @@ test("Add product to cart @master @sanity @regression @web", async ({ homePage, 
   });
 });
 
-test("End-to-end shopping flow @master @sanity @regression @end-to-end @web", async ({
+test("End-to-end shopping flow @master @sanity @regression @e2e @web", async ({
   homePage,
   registrationPage,
   loginPage,
